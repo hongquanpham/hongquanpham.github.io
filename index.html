@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phạm Hồng Quân: AI và tự động hóa marketing</title>
+<meta name="description" content="Portfolio của Phạm Hồng Quân: dùng AI để tự động hóa công việc marketing, từ kịch bản, dựng video đến đăng bài và báo cáo.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f9f6f1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Phạm Hồng Quân: AI và tự động hóa marketing">
+<meta property="og:description" content="Mình dùng AI để tự động hóa công việc marketing. Xem video, hình chụp và các dự án mình đã làm.">
+<meta property="og:url" content="https://hongquanpham.github.io/">
+<meta property="og:image" content="https://hongquanpham.github.io/anh/chia-se.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="chu/bricolage-grotesque-vietnamese-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="trang.css">
+</head>
+<body>
+<a class="bo-qua" href="#tac-pham">Tới danh sách tác phẩm</a>
+<canvas id="canh" aria-hidden="true"></canvas>
+
+<header class="dau sang">
+  <a href="#dau-trang" class="ten">Phạm Hồng Quân</a>
+  <nav aria-label="Mục chính">
+    <a href="#ai">Việc AI</a>
+    <a href="#du-an">Dự án</a>
+    <a href="#erp">ERP</a>
+    <a href="#tac-pham">Tác phẩm</a>
+    <a href="#lien-he" class="nut">Liên hệ</a>
+    <details class="muc-luc" id="muc-luc">
+      <summary>Menu</summary>
+      <div>
+        <a href="#ai">Việc AI</a>
+        <a href="#du-an">Dự án</a>
+        <a href="#erp">ERP</a>
+        <a href="#tac-pham">Tác phẩm</a>
+        <a href="#qua-trinh">Quá trình</a>
+        <a href="#lien-he">Liên hệ</a>
+      </div>
+    </details>
+  </nav>
+</header>
+
+<main id="dau-trang">
+  <section class="bay" id="bay" aria-label="Giới thiệu">
+    <div class="khung">
+      <div class="chao" id="chao">
+        <h1>Mình là Quân.</h1>
+        <p>Mình dùng AI để tự động hóa công việc marketing.</p>
+        <a class="nut dam mui" href="#du-an">Xem việc mình làm</a>
+      </div>
+      <p class="le trai" id="le-trai">Đi lên từ chụp hình, quay phim và dựng video. Từng làm vị trí cao nhất là Manager Marketing tại Tập đoàn Kim Liên Group.</p>
+      <p class="le phai" id="le-phai">Cuộn xuống để đi vào.</p>
+      <a class="the-noi" id="the-noi" href="#tac-pham">
+        <span class="chong"><img src="o/peace-11tr.webp" alt=""><img src="o/peace-2tr.webp" alt=""><img src="o/peace-16.webp" alt=""></span>
+        <span><b>11 triệu view</b><small>một video cho Peace Coffee</small></span>
+      </a>
+      <div class="toi-noi" id="toi-noi">
+        <h2>Những việc mình đã làm</h2>
+        <p>Kéo ngang để xoay. Bấm vào một khung để xem.</p>
+      </div>
+      <p class="nhan-o" id="nhan-o" aria-hidden="true"></p>
+    </div>
+  </section>
+
+  <section class="ai" id="ai">
+    <div class="ai-dinh">
+      <div class="ai-chu">
+        <h2>Ở Kim Liên Group, mình xây hệ thống tự động làm video.</h2>
+        <ol class="buoc" id="buoc">
+          <li><h3>Nhận clip</h3><p>Clip quay bằng điện thoại được tải lên Drive. Hệ thống tự thấy và xếp hàng chờ.</p></li>
+          <li><h3>Cắt</h3><p>AI nghe lời nói, bỏ đoạn vấp, đoạn lặp và khoảng lặng.</p></li>
+          <li><h3>Dựng</h3><p>Mỗi hãng xe có bộ quy tắc riêng về màu, chữ và nhịp. AI dựng theo đúng bộ đó.</p></li>
+          <li><h3>Thêm chữ và nhạc</h3><p>Phụ đề bám theo câu nói. Nhạc tự nhỏ lại khi có người nói.</p></li>
+          <li><h3>Xem lại</h3><p>Máy soát lỗi trước. Người xem lại rồi mới giao.</p></li>
+        </ol>
+      </div>
+      <div class="ban-dung" id="ban-dung">
+        <div class="tab-buoc" id="tab-buoc" role="group" aria-label="Các bước làm video"></div>
+        <div class="bang-dung" id="bang-dung">
+          <div class="ray hinh"></div>
+          <div class="ray chu" aria-hidden="true"></div>
+          <div class="ray nhac" aria-hidden="true"><svg preserveAspectRatio="none" viewBox="0 0 1000 100"><path/></svg></div>
+          <div class="kim" aria-hidden="true"></div>
+        </div>
+        <p class="meo" id="meo">Bấm vào clip để xem video, kéo clip để đổi chỗ. Hình minh họa bằng video mình đã làm.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="dang" id="dang">
+    <div class="dang-chu">
+      <h2>Video xong thì hệ thống lo luôn phần đăng.</h2>
+      <p>AI viết tiêu đề và mô tả riêng cho từng nền tảng, rồi xếp lịch cho nhiều kênh cùng lúc. Người xem lại và xác nhận. Đến giờ, video tự lên TikTok, YouTube và Facebook.</p>
+    </div>
+    <div>
+      <div class="lich" id="lich" aria-hidden="true">
+        <p class="ten-kenh">TikTok</p>
+        <img src="o/royal-top3.webp" width="480" height="600" loading="lazy" alt="" style="--t:0ms">
+        <img src="o/bhc-comtron.webp" width="480" height="600" loading="lazy" alt="" style="--t:90ms">
+        <img src="o/awake-logo.webp" width="480" height="600" loading="lazy" alt="" style="--t:180ms">
+        <img src="o/twothree-nha3.webp" width="480" height="600" loading="lazy" alt="" style="--t:270ms">
+        <img src="o/binhan-duc.webp" width="480" height="600" loading="lazy" alt="" style="--t:360ms">
+        <img src="o/jolo.webp" width="480" height="600" loading="lazy" alt="" style="--t:450ms">
+        <img src="o/aeon.webp" width="480" height="600" loading="lazy" alt="" style="--t:540ms">
+        <p class="ten-kenh">YouTube</p>
+        <img src="o/royal-top3.webp" width="480" height="600" loading="lazy" alt="" style="--t:160ms">
+        <img src="o/bhc-comtron.webp" width="480" height="600" loading="lazy" alt="" style="--t:250ms">
+        <img src="o/awake-logo.webp" width="480" height="600" loading="lazy" alt="" style="--t:340ms">
+        <img src="o/twothree-nha3.webp" width="480" height="600" loading="lazy" alt="" style="--t:430ms">
+        <img src="o/binhan-duc.webp" width="480" height="600" loading="lazy" alt="" style="--t:520ms">
+        <img src="o/jolo.webp" width="480" height="600" loading="lazy" alt="" style="--t:610ms">
+        <img src="o/aeon.webp" width="480" height="600" loading="lazy" alt="" style="--t:700ms">
+        <p class="ten-kenh">Facebook</p>
+        <img src="o/royal-top3.webp" width="480" height="600" loading="lazy" alt="" style="--t:320ms">
+        <img src="o/bhc-comtron.webp" width="480" height="600" loading="lazy" alt="" style="--t:410ms">
+        <img src="o/awake-logo.webp" width="480" height="600" loading="lazy" alt="" style="--t:500ms">
+        <img src="o/twothree-nha3.webp" width="480" height="600" loading="lazy" alt="" style="--t:590ms">
+        <img src="o/binhan-duc.webp" width="480" height="600" loading="lazy" alt="" style="--t:680ms">
+        <img src="o/jolo.webp" width="480" height="600" loading="lazy" alt="" style="--t:770ms">
+        <img src="o/aeon.webp" width="480" height="600" loading="lazy" alt="" style="--t:860ms">
+      </div>
+      <p class="chu-thich">Hình minh họa một tuần đăng bài.</p>
+    </div>
+  </section>
+
+  <section class="viec-khac" id="tu-dong">
+    <div>
+      <h2>Các việc marketing khác, mình cũng đưa AI vào.</h2>
+      <p class="cong-cu">Công cụ mình dùng: Claude, Gemini, Remotion, Descript, Metricool.</p>
+    </div>
+    <dl>
+      <div><dt>Viết kịch bản</dt><dd><b>AI làm</b> Viết kịch bản video từ thông tin chương trình.</dd><dd><b>Người giữ</b> Chốt thông tin, duyệt nội dung.</dd></div>
+      <div><dt>Viết bài website</dt><dd><b>AI làm</b> Viết bài chuẩn SEO và hẹn giờ đăng.</dd><dd><b>Người giữ</b> Duyệt bài.</dd></div>
+      <div><dt>Làm poster</dt><dd><b>AI làm</b> Vẽ nền. Phần mềm đặt chữ để không sai giá.</dd><dd><b>Người giữ</b> Soát giá và thời hạn ưu đãi.</dd></div>
+      <div><dt>Đọc lời</dt><dd><b>AI làm</b> Đọc kịch bản bằng giọng AI.</dd><dd><b>Người giữ</b> Duyệt lời đọc.</dd></div>
+      <div><dt>Báo cáo tháng</dt><dd><b>AI làm</b> Gom số liệu, soát lỗi và tổng hợp theo lịch hẹn sẵn.</dd><dd><b>Người giữ</b> Xem lại và quyết định.</dd></div>
+    </dl>
+  </section>
+
+
+  <section class="tien">
+    <h2>Mỗi tháng mình soát trên 1 tỷ đồng ngân sách marketing.</h2>
+    <p>Con số gần đúng. Mình đối chiếu từng khoản chi với kết quả mang về, rồi tổng hợp thành báo cáo.</p>
+  </section>
+
+  <section class="du-an" id="du-an">
+    <h2>Những việc mình làm ở Kim Liên Group.</h2>
+    <div class="nhom-viec">
+      <div><h3>Video</h3><ul><li>Video quảng cáo, từ kịch bản tới thành phẩm</li><li>Video dựng bằng AI từ clip quay điện thoại</li><li>Sổ tay và video hướng dẫn quay bằng điện thoại</li><li>Phim và bộ nhận diện cho sự kiện 33 năm</li></ul></div>
+      <div><h3>Nội dung và đăng bài</h3><ul><li>Lên lịch và đăng video lên TikTok, YouTube, Facebook</li><li>Bài viết chuẩn SEO cho website</li><li>Công cụ làm poster bằng AI</li></ul></div>
+      <div><h3>Quảng cáo và KOC</h3><ul><li>Quảng cáo trên Meta và TikTok</li><li>Website và tài liệu đào tạo cho KOC</li><li>Tìm, mời và chăm sóc KOC</li></ul></div>
+      <div><h3>Báo cáo</h3><ul><li>Kế hoạch và báo cáo marketing hằng tháng</li><li>Theo dõi ngân sách marketing</li></ul></div>
+      <div><h3>Hệ thống</h3><ul><li>Vận hành hệ thống AI dựng video trên nhiều máy</li><li>Bộ quy tắc dựng riêng cho từng thương hiệu</li></ul></div>
+    </div>
+  </section>
+
+  <section class="erp" id="erp">
+    <div class="erp-dau">
+      <h2>Mình có thể xây phần mềm ERP cho doanh nghiệp.</h2>
+      <p>ERP gom việc của các phòng về một chỗ, mỗi thông tin chỉ nhập một lần. Dưới đây là cách mình hình dung một đơn hàng đi qua phần mềm đó.</p>
+    </div>
+    <ol class="duong-don">
+      <li><h3>Marketing</h3><p>Khách để lại số. Phần mềm ghi khách đến từ bài nào.</p><p class="ai-giup">AI lọc khách cần gọi trước.</p></li>
+      <li><h3>Bán hàng</h3><p>Báo giá, lên đơn. Không phải nhập lại tên khách.</p><p class="ai-giup">AI soạn báo giá và tin nhắn.</p></li>
+      <li><h3>Kho</h3><p>Giữ hàng, trừ tồn ngay khi đơn được duyệt.</p><p class="ai-giup">AI nhắc món sắp hết.</p></li>
+      <li><h3>Thu chi</h3><p>Ghi tiền đã thu và công nợ theo từng đơn.</p><p class="ai-giup">AI dò khoản bị lệch.</p></li>
+      <li><h3>Báo cáo</h3><p>Người quản lý xem số mới nhất, không chờ cuối tháng.</p><p class="ai-giup">AI tóm tắt phần cần để ý.</p></li>
+    </ol>
+    <div class="erp-cuoi">
+      <div><h3>Mình đã làm gì gần với việc này</h3><p>Ở Kim Liên Group, mình vận hành hệ thống AI dựng video trên nhiều máy. Clip vào một chỗ, máy tự chia việc, người duyệt ở bước cuối.</p></div>
+      <div><h3>Mình sẽ bắt đầu thế nào</h3><p>Chọn một phòng, ghi lại cách họ đang làm, rồi dựng phần đó trước. Chạy song song với cách cũ tới khi khớp số mới mở sang phòng khác.</p></div>
+    </div>
+  </section>
+
+  <section class="tac-pham" id="tac-pham">
+    <div class="tp-dau">
+      <h2>Video</h2>
+      <div class="loc" id="loc" role="group" aria-label="Lọc theo loại"></div>
+    </div>
+    <ul class="luoi gon" id="luoi"></ul>
+    <button class="nut dam" id="them" type="button"></button>
+  </section>
+
+  <section class="bang" id="bang" aria-label="Ảnh chụp">
+    <div class="khung">
+      <h2 id="bang-chu"><span>Chụp nhẫn,</span> <span>chụp món ngon.</span></h2>
+      <p class="bang-ghi">Ảnh trang sức, đồ uống và món ăn cho các thương hiệu. Bấm vào ảnh để xem lớn.</p>
+    </div>
+  </section>
+
+  <section class="duong" id="duong">
+    <figure><img src="anh/kenh.webp" width="1600" height="900" loading="lazy" alt="Quân đứng trên mỏm đá, phía sau là sông Đà và núi"></figure>
+    <div class="duong-chu">
+      <h2>Ngoài giờ làm, mình đi.</h2>
+      <p>Quân Ngao Du là kênh du lịch bằng xe máy của mình. Mình tự quay, tự kể, và dùng chính quy trình AI của mình để dựng.</p>
+      <a class="nut dam mui" href="https://www.youtube.com/@quanngaodu34" target="_blank" rel="noopener">Xem kênh YouTube</a>
+    </div>
+  </section>
+
+  <section class="qua-trinh" id="qua-trinh">
+    <h2>Mình đã đi qua</h2>
+    <ol>
+      <li><span class="nam">2019 – 2022</span><div><h3>Tiệm cà phê Peace</h3><p>Làm marketing và quản lý tiệm.</p></div></li>
+      <li><span class="nam">2019 – 2023</span><div><h3>Lập trình viên</h3></div></li>
+      <li><span class="nam">Từ 2022</span><div><h3>Peace và PIC Marketing</h3><p>Viết nội dung, quay phim, chụp hình, dựng video.</p></div></li>
+      <li><span class="nam">Từ tháng 1/2026</span><div><h3>Kim Liên Group, Phòng Marketing Tập đoàn</h3><p>Chuyên viên marketing, phụ trách media và sản xuất video. Xây và vận hành hệ thống AI dựng video, viết bài, làm poster. Làm phim và bộ nhận diện cho sự kiện 33 năm.</p></div></li>
+      <li><span class="nam">Học vấn</span><div><h3>Đại học FPT</h3><p>Ngành công nghệ thông tin. Tốt nghiệp loại giỏi.</p></div></li>
+    </ol>
+  </section>
+</main>
+
+<footer class="lien-he" id="lien-he">
+  <h2>Mình muốn làm về AI và tự động hóa marketing.</h2>
+  <p class="muon">Việc nào trong phòng marketing đang lặp đi lặp lại, mình sẽ tìm cách giao cho máy. Người giữ phần ý tưởng và quyết định.</p>
+  <p class="goi"><a class="thu" href="tel:+84941148987">0941 148 987</a> <a class="thu" href="mailto:quanpham018@gmail.com">quanpham018@gmail.com</a></p>
+  <ul>
+    <li><a href="https://www.facebook.com/ph.quan3005/" target="_blank" rel="noopener">Facebook</a></li>
+    <li><a href="https://www.youtube.com/@quanngaodu34" target="_blank" rel="noopener">YouTube</a></li>
+    <li><a href="https://www.tiktok.com/@iuvietnam17" target="_blank" rel="noopener">TikTok</a></li>
+  </ul>
+</footer>
+
+<dialog id="xem" aria-labelledby="xem-ten">
+  <button class="dong" id="dong">Đóng</button>
+  <div class="xem-hinh" id="xem-hinh"></div>
+  <div class="xem-chu"><h2 id="xem-ten"></h2><p id="xem-khach"></p></div>
+</dialog>
+<script src="trang.js" defer></script>
+</body>
+</html>
