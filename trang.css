@@ -347,3 +347,9 @@ footer.lien-he{background:var(--rung);color:var(--may)}
 @media (max-width:800px) and (max-height:720px){.meo{display:none}.ai-dinh{gap:12px;padding-bottom:16px}.buoc p{font-size:1rem}.bang-dung{grid-template-rows:minmax(0,1fr) 36px 26px;gap:6px}}
 /* màn cảm ứng không có con trỏ: bỏ hiệu ứng loang cho nhẹ máy */
 @media (hover:none){.tab-buoc button,.tab-buoc button::before{transition:none}}
+/* bóng kính nhiều lớp trên 6 clip làm khựng lúc mới lướt tới: thay bằng một viền sáng; tách lớp để trình duyệt vẽ sẵn */
+.ray.hinh .mau::after{background:none;box-shadow:none;filter:none;backdrop-filter:none;mix-blend-mode:normal;border:1px solid #ffffff3d}
+.ray.hinh .mau{will-change:transform}
+/* máy không có card màn hình: bỏ bóng kính, chỉ giữ viền */
+.tinh .luoi .bia::after,.tinh .mau::after{background:none;box-shadow:none;border:1px solid #ffffff3d}
+.tinh .luoi .bia{transform:none;transition:none}
